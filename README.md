@@ -9,7 +9,7 @@ MVP de análise exploratória e pré-processamento de dados da pós-graduação 
 O trabalho analisa a trajetória das músicas de Taylor Swift no Billboard Hot 100 e o que está associado ao tempo de permanência delas no chart.
 
 - **H1.** Músicas que estreiam no top 10 permanecem mais semanas no Hot 100 do que músicas que estreiam abaixo da 40ª posição.
-- **H2.** No caso de Taylor Swift, músicas que estreiam em bloco (junto com várias outras músicas dela na mesma semana, geralmente na semana de lançamento de um álbum) permanecem mais semanas no Hot 100 do que músicas que estreiam sozinhas.
+- **H2.** No caso de Taylor Swift, músicas que estreiam em bloco (junto com várias outras músicas dela no mesmo dia, geralmente em formato de álbum) permanecem mais semanas no Hot 100 do que músicas que estreiam sozinhas.
 
 O objetivo é descritivo; não há treinamento de modelos.
 
